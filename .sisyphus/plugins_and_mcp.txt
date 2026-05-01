@@ -1,0 +1,42 @@
+OpenCode Plugins and MCP Servers
+
+Core Plugin:
+- oh-my-opencode: The core OhMyOpenCode platform plugin providing orchestration capabilities
+
+Skills:
+- playwright: Browser automation tasks
+- frontend-ui-ux: UI/UX design
+- git-master: Git operations
+- dev-browser: Browser automation
+- glm-plan-usage:usage-query-skill: Usage query for GLM Coding Plan
+
+MCP Servers:
+- web-reader_webReader: Fetch and convert URL to LLM input
+- zread_search_doc: Search documentation, issues, commits on GitHub
+- zread_read_file: Read file content from GitHub repo
+- zread_get_repo_structure: Get repo directory structure
+- web-search-prime_web_search_prime: Search web information
+- zai-mcp-server_ui_to_artifact: Convert UI screenshots to artifacts
+- zai-mcp-server_extract_text_from_screenshot: Extract text from screenshots
+- zai-mcp-server_diagnose_error_screenshot: Diagnose error screenshots
+- zai-mcp-server_understand_technical_diagram: Analyze technical diagrams
+- zai-mcp-server_analyze_data_visualization: Analyze data visualizations
+- zai-mcp-server_ui_diff_check: Compare UI screenshots
+- zai-mcp-server_analyze_image: General image analysis
+- zai-mcp-server_analyze_video: Analyze video content
+- grep_app_searchGitHub: Search GitHub for code examples
+- websearch_web_search_exa: Web search
+- context7_resolve-library-id: Resolve library ID
+- context7_query-docs: Query library documentation
+- github-mcp-server: GitHub operations (issues, PRs, code search, actions, copilot spaces)
+
+Commands:
+- /init-deep: Initialize hierarchical AGENTS.md knowledge base
+- /ralph-loop: Start self-referential development loop
+- /ulw-loop: Start ultrawork loop
+- /cancel-ralph: Cancel active Ralph Loop
+- /refactor: Intelligent refactoring
+- /start-work: Start Sisyphus work session
+- /stop-continuation: Stop continuation mechanisms
+- /handoff: Create context summary
+- /glm-plan-usage:usage-query: Query usage information

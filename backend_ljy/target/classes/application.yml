@@ -1,0 +1,53 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1 # Global prefix as requested
+
+spring:
+  application:
+    name: backend-ljy
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  # H2 DataSource Configuration
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:./data/demo_db;AUTO_SERVER=TRUE
+    username: sa
+    password:
+  # H2 Console
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  # JPA Configuration
+  jpa:
+    open-in-view: false
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  # Multipart File Upload
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# OpenAPI / Swagger Configuration
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+model:
+  api:
+    base-url: ${MODEL_API_BASE_URL:http://127.0.0.1:8000}
+    predict-path: ${MODEL_API_PREDICT_PATH:/predict}
+    health-path: ${MODEL_API_HEALTH_PATH:/health}
+    connect-timeout-ms: ${MODEL_API_CONNECT_TIMEOUT_MS:3000}
+    read-timeout-ms: ${MODEL_API_READ_TIMEOUT_MS:10000}

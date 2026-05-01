@@ -1,0 +1,9 @@
+torch
+pandas
+pyarrow
+scikit-learn
+tqdm
+fastapi
+uvicorn
+pydantic
+requests
